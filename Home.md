@@ -7,7 +7,7 @@ ternlight提供了一个简单的demo(源码位于[demos](https://github.com/fan
     <script type="text/javascript" src="js/ternlight-1.0.min.js"></script>
 ```
 * 通过javascript实现自己的Shape类型    
-  可参考demo中MyShape.js中定义的MyShape类型，或参考[Shape](Shape.md)中的说明。
+  可参考demo中MyShape.js中定义的MyShape类型，或参考[Shape](Shape)中的说明。
 * 在html页面中加入canvas对象   
 
 ```html
@@ -60,4 +60,4 @@ ternlight设计思路来自于.net上的NetronLight，这是一款优秀的开�
   同样，Connection上也只有首尾的端点才能去连接到Shape，这两个端点也成为连接点；当Connection为折线时，为了方便鼠标拖动来改变折线的延伸和走向，除端点之外，在各个折点和线段的中间也放置了连接点，但只能用于鼠标拖动。 
 * 可绘制对象([UIElement](UIElement))      
   以上的概念，无论画布、图元还是连接点，都是需要通过HTML5 Canvas API进行绘制的，统称为可绘制对象。对应地，在ternlight的类设计中，Diagram、DiagramItem等都是从UIElement直接或间接继承来的。    
-  简单的可绘制对象在实现时可直接继承自UIElement，而复杂的、由简单对象组合而成的可绘制对象（可作为其他对象的容器），由类[UIContainer](UIContainer.md)来实现，Diagram、DiagramItem均继承自UIContainer。
+  简单的可绘制对象在实现时可直接继承自UIElement，而复杂的、由简单对象组合而成的可绘制对象（可作为其他对象的容器），由类[UIContainer](UIContainer)来实现，Diagram、DiagramItem均继承自UIContainer。

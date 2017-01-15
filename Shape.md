@@ -1,5 +1,5 @@
 # Shape
-图形对象，继承自[DiagramItem](DiagramItem.md)。该类型仍然是一个抽象类型，具体的图形对象需要应用自行定义并实现，但必须从Shape类继承。
+图形对象，继承自[DiagramItem](DiagramItem)。该类型仍然是一个抽象类型，具体的图形对象需要应用自行定义并实现，但必须从Shape类继承。
 # RectangleShape
 ternlight内置的唯一图形对象实现，继承自Shape类，实现了一个形状为矩形的图元对象。该对象在矩形的上下左右四条边的中间各放置一个Connector对象，用于和连线进行连接。
 # Demo: MyShape

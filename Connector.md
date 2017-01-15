@@ -1,5 +1,5 @@
 # Connector
-连接点，顾名思义就是用于去辅助连接画布上的图元对象。Shape对象之间通过连线[Connection](Connection.md)来彼此连接，这确定了流程的走向（如果你的应用是流程图类型的话）；然而Connection和Shape之间的粘合，是通过Connector对象实现的。    
+连接点，顾名思义就是用于去辅助连接画布上的图元对象。Shape对象之间通过连线[Connection](Connection)来彼此连接，这确定了流程的走向（如果你的应用是流程图类型的话）；然而Connection和Shape之间的粘合，是通过Connector对象实现的。    
 Connector类型为抽象类，实际使用中的连接点分别是LineConnector和ShapeConnector。    
 通常来说：
     
@@ -61,7 +61,7 @@ Connector类型为抽象类，实际使用中的连接点分别是LineConnector�
       polys: 如果是需要连接为折线，则需要在该参数中描述折线的走向。
 目标ct也必须是一个ShapeConnector，该方法，意在为两个Shape之间生成一条连线，且连线的起始点与本连接点“粘合”，终点则与ct参数指向的连接点粘合。
 
-注： polys参数为空，则生成的是一条直线。为折线时，该参数描述折线的走向，其详细格式详见 [Connection](Connection.md) 的getPointsString()方法的说明。     
+注： polys参数为空，则生成的是一条直线。为折线时，该参数描述折线的走向，其详细格式详见 [Connection](Connection) 的getPointsString()方法的说明。     
 ### void addAttached(ct)
     
       参数ct: 目标连接点对象

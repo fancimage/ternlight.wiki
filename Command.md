@@ -67,7 +67,7 @@ UndoManager是一系列可以undo/redo的命令(Command)的集合，一个画布
       参数child: 将要绑定到parent的连接点
       参数parent:将被child绑定的连接点
       参数toAttach： 为true--进行绑定 ；为false--进行解绑定
-连接点与图形和连线之间的“粘合”关系，请参见[Connector](Connector.md) 。     
+连接点与图形和连线之间的“粘合”关系，请参见[Connector](Connector) 。     
 ## ConnectorMoveCommand
 将Connector移动一定的距离，用于用户在画布上拖拽连线（并非整体移动连线，而是移动其中的一个端点）。经过Connector的移动，连线可能会被延长，或者改变折线的走向。
 ### 构造函数: ConnectorMoveCommand(ct,offsetX,offsetY)

@@ -10,7 +10,7 @@ ternlight提供了全局函数namespace，用于创建一个名称空间，这�
         prototypes: 类的成员函数声明(JSON对象)
 
 
-  ternlight中大部分对外暴露的类和函数都存在于tern名称空间下，tern下有两个下级名称空间Commands和Actions，分别用于定义和实现命令(参见[Command](Command.md))对象和动作对象。  
+  ternlight中大部分对外暴露的类和函数都存在于tern名称空间下，tern下有两个下级名称空间Commands和Actions，分别用于定义和实现命令(参见[Command](Command))对象和动作对象。  
 
   通过classdef定义的类，可通过tern.isAssignableFrom(childType,parentType)函数来判断类型childType是否是从parentType继承而来的。    
 

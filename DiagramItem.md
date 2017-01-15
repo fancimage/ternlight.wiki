@@ -1,8 +1,8 @@
 # DiagramItem
-图元对象，继承自[UIContainer](UIContainer.md)。图形(Shape)、连线(Connection)都是图元对象，这些具体的图元对象均需继承自DiagramItem。画布[diagram](Diagram.md)的子对象都是图元类型对象。
+图元对象，继承自[UIContainer](UIContainer)。图形(Shape)、连线(Connection)都是图元对象，这些具体的图元对象均需继承自DiagramItem。画布[diagram](Diagram)的子对象都是图元类型对象。
 ## 属性
 ### connectors: array
-图元对象中的[连接点](Connector.md)对象集合。图元对象直接的连接都需要通过连接点来完成。
+图元对象中的[连接点](Connector)对象集合。图元对象直接的连接都需要通过连接点来完成。
 ## 公共方法
 ### Connector insertConnector(index,child)
 
